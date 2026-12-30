@@ -4,19 +4,19 @@
         box-sizing: border-box;
     }
 
-    .row>.items {
-        padding: 0 8px;
+    /* Project grid: every card gets the same 5:4 frame so the
+       isotope layout lines up in even rows, whatever the photo's size. */
+    .portfolio .gallery .items .item-img {
+        aspect-ratio: 5 / 4;
     }
 
-    .row:after {
-        content: "";
-        display: table;
-        clear: both;
-    }
-
-    .items {
-        float: left;
-        width: 25%;
+    .portfolio .gallery .items .item-img img.gallery-image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        margin-bottom: 0;
+        object-fit: cover;
+        object-position: center;
     }
 
     /* The Modal (background) */
@@ -288,7 +288,7 @@
                     <a href="#">
                         <div class="items theaters three-column mt-50">
                             <div class="item-img bg-img">
-                                <img src="img/portfolio/mas/6.webp" style="width:100%" class="gallery-image">
+                                <img src="img/portfolio/mas/6.webp" class="gallery-image">
                                 <div class="info mt-10">
                                     <h5>Mr.Peter</h5>
                                     <span>Civil Construction, Structural design</span><br>
@@ -462,7 +462,7 @@
                     <a href="#">
                         <div class="items theaters three-column mt-50">
                             <div class="item-img bg-img">
-                                <img src="img/portfolio/mas/20.webp" style="width:100%; height: 450px;" class="gallery-image">
+                                <img src="img/portfolio/mas/20.webp" class="gallery-image">
                                 <div class="info mt-10">
                                     <h5>Residence</h5>
                                     <span>Vedha Kumaran Architect</span><br>
@@ -476,7 +476,7 @@
                     <a href="#">
                         <div class="items theaters three-column mt-50">
                             <div class="item-img bg-img">
-                                <img src="img/portfolio/mas/21.webp" style="width:100%; height:450px;" class="gallery-image">
+                                <img src="img/portfolio/mas/21.webp" class="gallery-image">
                                 <div class="info mt-10">
                                     <h5>Eden Garden</h5>
                                     <span>Sekkizhar Architect</span><br>
@@ -488,8 +488,8 @@
 
                     <a href="#">
                         <div class="items theaters three-column mt-50">
-                            <div class="item-img bg-img" style="height: 300px; width: 500px;">
-                                <img src="img/portfolio/mas/22.webp" style="width:100%;" class="gallery-image">
+                            <div class="item-img bg-img">
+                                <img src="img/portfolio/mas/22.webp" class="gallery-image">
                                 <div class="info mt-10">
                                     <h5>Residence</h5>
                                     <span>Ar.K K.Karthick, ADS Architecture</span><br>

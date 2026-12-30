@@ -36,14 +36,6 @@
 
 
 
-    <!-- ==================== Start Loading ==================== -->
-
-    <div id="preloader">
-        <div class="loading-text">Kishen Structural Consultants</div>
-    </div>
-
-    <!-- ==================== End Loading ==================== -->
-
 
     <!-- ==================== Start progress-scroll-button ==================== -->
 

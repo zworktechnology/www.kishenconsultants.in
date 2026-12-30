@@ -450,20 +450,6 @@ $(window).on("load", function () {
 });
 
 
-/* ===============================  Preloader page  =============================== */
-
-paceOptions = {
-    ajax: true,
-    document: true,
-    eventLag: false
-};
-
-Pace.on('done', function () {
-    $('#preloader').addClass("isdone");
-    $('.loading-text').addClass("isdone");
-});
-
-
 /* ===============================  Scroll back to top  =============================== */
 
 $(document).ready(function () {
